@@ -10,6 +10,12 @@ One note per day — updated automatically via GitHub Actions.
 
 ---
 
+## 2026-11-30
+
+> *Tool use transforms LLMs from readers into actors. — Agentic AI principle*
+
+---
+
 ## 2026-11-28
 
 > *Prompt engineering is context engineering — every token in the context window is a decision.*
