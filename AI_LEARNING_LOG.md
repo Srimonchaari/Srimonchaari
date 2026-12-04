@@ -10,6 +10,12 @@ One note per day — updated automatically via GitHub Actions.
 
 ---
 
+## 2026-12-04
+
+> *Chunking strategy is the most underrated decision in a RAG pipeline.*
+
+---
+
 ## 2026-11-30
 
 > *Tool use transforms LLMs from readers into actors. — Agentic AI principle*
