@@ -4,6 +4,12 @@ One note per day — updated automatically via GitHub Actions.
 
 ---
 
+## 2026-12-07
+
+> *Fine-tuning without evaluation is wishful thinking.*
+
+---
+
 ## 2026-12-04
 
 > *Chunking strategy is the most underrated decision in a RAG pipeline.*
