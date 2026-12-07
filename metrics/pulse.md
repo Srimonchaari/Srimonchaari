@@ -4,6 +4,7 @@ Auto-updated via GitHub Actions.
 
 | Date | Day | Metric / Observation |
 |---|---|---|
+| 2026-12-07 | Day 798 | p99 latency SLA met: 99.4% of requests under 500ms this week |
 | 2026-12-01 | Day 792 | Vector DB index rebuilt: query time dropped from 480ms to 95ms |
 | 2026-11-30 | Day 791 | LangGraph stateful agent handles 6-step MEMS diagnostic flow |
 | 2026-11-29 | Day 790 | Grafana dashboard live: cost-per-query visible to stakeholders |
@@ -93,4 +94,3 @@ Auto-updated via GitHub Actions.
 | 2026-07-02 | Day 640 | Grafana dashboard live: cost-per-query visible to stakeholders |
 | 2026-07-01 | Day 639 | BM25 + dense hybrid retrieval: +7% top-5 accuracy vs dense-only |
 | 2026-06-30 | Day 638 | MLflow experiment tracking: 47 runs logged this sprint |
-| 2026-06-29 | Day 637 | Chunking strategy A/B test: semantic > fixed-size by 9% recall |
