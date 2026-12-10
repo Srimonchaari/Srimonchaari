@@ -10,6 +10,12 @@ One note per day — updated automatically via GitHub Actions.
 
 ---
 
+## 2026-12-10
+
+> *The transformer architecture is a general-purpose differentiable computer. — Andrej Karpathy*
+
+---
+
 ## 2026-12-07
 
 > *Fine-tuning without evaluation is wishful thinking.*
