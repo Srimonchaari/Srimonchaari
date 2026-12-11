@@ -4,6 +4,12 @@ One note per day — updated automatically via GitHub Actions.
 
 ---
 
+## 2026-12-11
+
+> *Reinforcement learning from human feedback (RLHF) aligns model outputs with human preferences. — Christiano et al., 2017*
+
+---
+
 ## 2026-12-10
 
 > *The transformer architecture is a general-purpose differentiable computer. — Andrej Karpathy*
