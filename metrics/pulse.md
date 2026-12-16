@@ -4,6 +4,7 @@ Auto-updated via GitHub Actions.
 
 | Date | Day | Metric / Observation |
 |---|---|---|
+| 2026-12-16 | Day 807 | Inference cache hit rate: 34% — saves ~€0.12/1K queries |
 | 2026-12-15 | Day 806 | Anomaly detection model: precision 0.91, recall 0.88 on held-out set |
 | 2026-12-08 | Day 799 | Agentic tool-call success rate: 97.2% on 340 production traces |
 | 2026-12-07 | Day 798 | p99 latency SLA met: 99.4% of requests under 500ms this week |
@@ -93,4 +94,3 @@ Auto-updated via GitHub Actions.
 | 2026-07-07 | Day 645 | Sentence-BERT fine-tune: domain vocab coverage +23% on MEMS corpus |
 | 2026-07-06 | Day 644 | Ollama local inference: zero external API calls for dev environment |
 | 2026-07-03 | Day 641 | LangGraph stateful agent handles 6-step MEMS diagnostic flow |
-| 2026-07-02 | Day 640 | Grafana dashboard live: cost-per-query visible to stakeholders |
