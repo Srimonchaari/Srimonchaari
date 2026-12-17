@@ -10,6 +10,12 @@ One note per day — updated automatically via GitHub Actions.
 
 ---
 
+## 2026-12-17
+
+> *Prometheus metrics answer what is happening. Logs answer why it happened.*
+
+---
+
 ## 2026-12-15
 
 > *Infrastructure is not separate from AI engineering — the model is only as good as its deployment.*
