@@ -4,6 +4,12 @@ One note per day — updated automatically via GitHub Actions.
 
 ---
 
+## 2026-12-19
+
+> *CI/CD for ML means testing data, model behavior, and deployment — not just code.*
+
+---
+
 ## 2026-12-17
 
 > *Prometheus metrics answer what is happening. Logs answer why it happened.*
