@@ -4,6 +4,7 @@ Auto-updated via GitHub Actions.
 
 | Date | Day | Metric / Observation |
 |---|---|---|
+| 2026-12-20 | Day 811 | LLM token cost cut 28% with prompt compression techniques |
 | 2026-12-18 | Day 809 | NCF model: Precision@10 = 0.2567, beats published SOTA benchmark |
 | 2026-12-16 | Day 807 | Inference cache hit rate: 34% — saves ~€0.12/1K queries |
 | 2026-12-15 | Day 806 | Anomaly detection model: precision 0.91, recall 0.88 on held-out set |
@@ -93,4 +94,3 @@ Auto-updated via GitHub Actions.
 | 2026-07-10 | Day 648 | p99 latency SLA met: 99.4% of requests under 500ms this week |
 | 2026-07-09 | Day 647 | Docker compose stack: one-command deploy for full observability stack |
 | 2026-07-07 | Day 645 | Sentence-BERT fine-tune: domain vocab coverage +23% on MEMS corpus |
-| 2026-07-06 | Day 644 | Ollama local inference: zero external API calls for dev environment |
