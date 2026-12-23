@@ -16,6 +16,12 @@ One note per day — updated automatically via GitHub Actions.
 
 ---
 
+## 2026-12-23
+
+> *FastAPI is the right choice for ML inference APIs — async-first, type-safe, and auto-documented.*
+
+---
+
 ## 2026-12-19
 
 > *CI/CD for ML means testing data, model behavior, and deployment — not just code.*
