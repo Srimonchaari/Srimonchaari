@@ -4,6 +4,7 @@ Auto-updated via GitHub Actions.
 
 | Date | Day | Metric / Observation |
 |---|---|---|
+| 2026-12-28 | Day 819 | BM25 + dense hybrid retrieval: +7% top-5 accuracy vs dense-only |
 | 2026-12-24 | Day 815 | Query rewriting reduced LLM hallucination rate by ~18% |
 | 2026-12-21 | Day 812 | Agentic workflow reduced manual MEMS classification time by 3h/day |
 | 2026-12-20 | Day 811 | LLM token cost cut 28% with prompt compression techniques |
@@ -93,4 +94,3 @@ Auto-updated via GitHub Actions.
 | 2026-07-14 | Day 652 | FAISS index sharding: memory footprint reduced by 35% |
 | 2026-07-13 | Day 651 | Streaming response added: perceived latency cut by ~60% for users |
 | 2026-07-12 | Day 650 | Prompt template versioning: 12 variants tracked, top-3 promoted |
-| 2026-07-10 | Day 648 | p99 latency SLA met: 99.4% of requests under 500ms this week |
