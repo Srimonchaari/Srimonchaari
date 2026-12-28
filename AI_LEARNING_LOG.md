@@ -10,6 +10,12 @@ One note per day — updated automatically via GitHub Actions.
 
 ---
 
+## 2026-12-28
+
+> *FAISS is fast but HNSW indexes scale better for approximate nearest neighbor at production volume.*
+
+---
+
 ## 2026-12-23
 
 > *FastAPI is the right choice for ML inference APIs — async-first, type-safe, and auto-documented.*
