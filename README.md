@@ -2,20 +2,35 @@
 
 Software engineer at [Ansehn](https://www.ansehn.com/), where we show B2B companies how AI assistants like ChatGPT compare them with their competitors.
 
-I have about 2.5 years of work experience in software and AI, including an internship and a working student role at Bosch. I'm also finishing my M.Sc. in Artificial Intelligence at BTU Cottbus-Senftenberg.
+I have about 2.5 years of work experience in software and AI across Germany and India, including an internship and a working student role at Bosch.
 
 [Website](https://www.srimonchaari.eu) · [LinkedIn](https://www.linkedin.com/in/srimon/) · [Email](mailto:srimonchaari@gmail.com)
 
+## About me
+
+I like taking things apart to see how they work. When a technology catches my interest, I want to understand the science behind it, and I learn that best by building it myself. Lately that's mostly AI.
+
+Outside of work, I'm a national-level diver and state-level swimmer.
+
 ## Experience
 
-| Company | Role | Period |
-| --- | --- | --- |
-| Ansehn | Software Engineer | Nov 2026 to now |
-| Robert Bosch | AI Engineer, Working Student | Nov 2025 to 2026 |
-| Robert Bosch | AI Engineering Intern | Apr 2025 to Oct 2025 |
-| Big Bang Boom Solutions | System Engineer | Nov 2023 to Sep 2024 |
+| Company | Role | Country | Period |
+| --- | --- | --- | --- |
+| Ansehn | Software Engineer | Germany | Nov 2026 to now |
+| Robert Bosch | AI Engineer, Working Student | Germany | Nov 2025 to 2026 |
+| Robert Bosch | AI Engineering Intern | Germany | Apr 2025 to Oct 2025 |
+| Big Bang Boom Solutions | System Engineer | India | Nov 2023 to Sep 2024 |
 
 At Bosch I built an internal web app that engineers use to find the cause of wafer defects. It cut the processing time from 25 minutes to 7.
+
+## Education
+
+| University | Degree | Country | Period |
+| --- | --- | --- | --- |
+| BTU Cottbus-Senftenberg | M.Sc. Artificial Intelligence | Germany | Oct 2024 to now |
+| Sathyabama Institute of Science and Technology | B.E. Computer Science and Engineering | India | Jun 2020 to May 2024 |
+
+I moved from India to Germany in 2024 to start my master's.
 
 ## Master's thesis
 
