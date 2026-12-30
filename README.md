@@ -18,10 +18,10 @@ I used to compete in high board diving at national level and swimming at state l
 
 | Company | Role | Country | Period |
 | --- | --- | --- | --- |
-| Ansehn | Software Engineer | Germany | Nov 2026 to now |
-| Robert Bosch | AI Engineer, Working Student | Germany | Nov 2025 to 2026 |
-| Robert Bosch | AI Engineering Intern | Germany | Apr 2025 to Oct 2025 |
-| Big Bang Boom Solutions | System Engineer | India | Nov 2023 to Sep 2024 |
+| [Ansehn](https://www.ansehn.com/) | Software Engineer | Germany | Nov 2026 to now |
+| [Robert Bosch](https://www.bosch.com/) | AI Engineer, Working Student | Germany | Nov 2025 to 2026 |
+| [Robert Bosch](https://www.bosch.com/) | AI Engineering Intern | Germany | Apr 2025 to Oct 2025 |
+| [Big Bang Boom Solutions](https://www.bigbangboom.com/) | System Engineer | India | Nov 2023 to Sep 2024 |
 
 At Bosch I built an internal web app that engineers use to find the cause of wafer defects, which cut the processing time from 25 minutes to 7. I started there as an intern, and they trusted me enough to keep me on as a working student. I also explored new tech with my team and made good connections that I still keep up.
 
@@ -31,8 +31,8 @@ At Big Bang Boom Solutions I worked on drone navigation and on monitoring system
 
 | University | Degree | Country | Period |
 | --- | --- | --- | --- |
-| BTU Cottbus-Senftenberg | M.Sc. Artificial Intelligence | Germany | Oct 2024 to now |
-| Sathyabama Institute of Science and Technology | B.E. Computer Science and Engineering | India | Jun 2020 to May 2024 |
+| [BTU Cottbus-Senftenberg](https://www.b-tu.de/en/) | M.Sc. Artificial Intelligence | Germany | Oct 2024 to now |
+| [Sathyabama Institute of Science and Technology](https://www.sathyabama.ac.in/) | B.E. Computer Science and Engineering | India | Jun 2020 to May 2024 |
 
 I moved from India to Germany in 2024 to start my master's.
 
