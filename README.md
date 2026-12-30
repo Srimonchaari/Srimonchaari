@@ -8,9 +8,9 @@ I've worked in software and AI for about 2.5 years in Germany and India, includi
 
 ## 👋 About me
 
-> "What I cannot create, I do not understand." (Richard Feynman)
+> "The process is more important than the result." (MS Dhoni)
 
-That's how I learn too. I take things apart, look at the science behind them and build my own version. Lately that's mostly AI.
+I say this a lot, and it's how I work. I take things apart, look at the science behind them and build my own version. Lately that's mostly AI.
 
 I listen first, then share my ideas. I'm always up for a chat about tech, because it helps me think.
 
