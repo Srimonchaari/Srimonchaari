@@ -23,7 +23,7 @@ I used to compete in high board diving at national level and swimming at state l
 | Robert Bosch | AI Engineering Intern | Germany | Apr 2025 to Oct 2025 |
 | Big Bang Boom Solutions | System Engineer | India | Nov 2023 to Sep 2024 |
 
-At Bosch I built an internal web app that engineers use to find the cause of wafer defects. It cut the processing time from 25 minutes to 7. I spent my last month there handing over my work and talking with the people I'd worked with.
+I started at Bosch as an intern, and they trusted me enough to keep me on as a working student. I built an internal web app that engineers use to find the cause of wafer defects, which cut the processing time from 25 minutes to 7. I also explored new tech with my team and made good connections that I still keep up.
 
 ## 🎓 Education
 
