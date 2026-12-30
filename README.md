@@ -12,7 +12,7 @@ I like taking things apart to see how they work. When a technology catches my in
 
 I'm a listener first, but I like to add my own ideas too. I'm always up for an open conversation about tech, because talking things through helps me think.
 
-I used to compete as a national-level diver and state-level swimmer. These days I swim for recovery.
+I used to compete in high board diving at national level and swimming at state level, so I'm not afraid of heights or of taking a risk. These days I swim for recovery.
 
 ## 💼 Experience
 
