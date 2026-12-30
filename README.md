@@ -21,7 +21,7 @@ I used to compete in high board diving at national level and swimming at state l
 | Company | Role | Country | Period |
 | --- | --- | --- | --- |
 | [Ansehn](https://www.ansehn.com/) | Software Engineer | Germany | Nov 2026 to now |
-| [Robert Bosch](https://www.bosch.com/) | AI Engineer, Working Student | Germany | Nov 2025 to 2026 |
+| [Robert Bosch](https://www.bosch.com/) | AI Engineer, Working Student | Germany | Nov 2025 to Nov 2026 |
 | [Robert Bosch](https://www.bosch.com/) | AI Engineering Intern | Germany | Apr 2025 to Oct 2025 |
 | [Big Bang Boom Solutions](https://www.bigbangboom.com/) | System Engineer | India | Nov 2023 to Sep 2024 |
 
