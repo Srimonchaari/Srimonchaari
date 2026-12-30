@@ -2,17 +2,19 @@
 
 Software engineer at [Ansehn](https://www.ansehn.com/), where we show B2B companies how AI assistants like ChatGPT compare them with their competitors.
 
-I have about 2.5 years of work experience in software and AI across Germany and India, including an internship and a working student role at Bosch.
+I've worked in software and AI for about 2.5 years in Germany and India, including an internship and a working student role at Bosch.
 
 [Website](https://www.srimonchaari.eu) · [LinkedIn](https://www.linkedin.com/in/srimon/) · [Email](mailto:srimonchaari@gmail.com)
 
 ## 👋 About me
 
-I like taking things apart to see how they work. When a technology interests me, I want to understand the science behind it, and I learn best by building it myself. Lately that's mostly AI.
+> "What I cannot create, I do not understand." (Richard Feynman)
 
-I listen first, then add my own ideas. I'm always up for an open conversation about tech, because talking things through helps me think.
+That's how I learn too. I take things apart, look at the science behind them and build my own version. Lately that's mostly AI.
 
-I used to compete in high board diving at national level and swimming at state level, so I'm not afraid of heights or of taking a risk. These days I swim for recovery.
+I listen first, then share my ideas. I'm always up for a chat about tech, because it helps me think.
+
+I used to compete in high board diving at national level and swimming at state level, so heights and risks don't scare me. These days I swim for recovery.
 
 ## 💼 Experience
 
@@ -23,9 +25,9 @@ I used to compete in high board diving at national level and swimming at state l
 | [Robert Bosch](https://www.bosch.com/) | AI Engineering Intern | Germany | Apr 2025 to Oct 2025 |
 | [Big Bang Boom Solutions](https://www.bigbangboom.com/) | System Engineer | India | Nov 2023 to Sep 2024 |
 
-At Bosch I built an internal web app that engineers use to find the cause of wafer defects, which cut the processing time from 25 minutes to 7. I started there as an intern, and they trusted me enough to keep me on as a working student. I also explored new tech with my team and made good connections that I still keep up.
+At Bosch I built an internal web app that helps engineers find the cause of wafer defects. It cut the processing time from 25 minutes to 7. I started as an intern, and they trusted me enough to keep me on as a working student. I'm still in touch with the team.
 
-At Big Bang Boom Solutions I worked on drone navigation and on monitoring systems that combine several sensors.
+At Big Bang Boom Solutions I worked on drone navigation and multi-sensor monitoring systems.
 
 ## 🎓 Education
 
@@ -40,18 +42,18 @@ I moved from India to Germany in 2024 to start my master's.
 
 **[Attribution-Guided Mixed-Precision Quantization for Dynamic Facial Expression Recognition](https://github.com/Srimonchaari/Attribution-Guided-Mixed-Precision-Quantization-for-Dynamic-Facial-Expression-Recognition)**
 
-I test whether heatmaps can show which parts of a video emotion recognition model need more precision when you compress it. So far they work as well as the usual method, but not better. The compressed model is about 9 times smaller (339.5 MB to 36.2 MB) and loses about 3 points of accuracy (UAR).
+When you compress an AI model, some parts need more precision than others. I test whether heatmaps can find those parts in a model that reads emotions from video. So far they work as well as the usual method, but not better. The compressed model is about 9 times smaller and scores about 3 points lower.
 
-The experiments are done and I'm writing it up now. If you have feedback, please [open an issue](https://github.com/Srimonchaari/Attribution-Guided-Mixed-Precision-Quantization-for-Dynamic-Facial-Expression-Recognition/issues/new).
+The experiments are done and I'm writing it up. If you have feedback, please [open an issue](https://github.com/Srimonchaari/Attribution-Guided-Mixed-Precision-Quantization-for-Dynamic-Facial-Expression-Recognition/issues/new).
 
 ## 🛠️ Projects
 
-- [BHAAG AI](https://bhaag-ai.fly.dev/): an AI web app that writes job applications and checks every claim against your real experience
-- [SensorSpeak](https://github.com/Srimonchaari/SensorSpeak): ask questions about motion sensor data in plain English, fully offline
+- [BHAAG AI](https://bhaag-ai.fly.dev/): writes job applications with AI and checks every claim against your real experience
+- [SensorSpeak](https://github.com/Srimonchaari/SensorSpeak): answers questions about motion sensor data in plain English, fully offline
 
 ## 💻 Tech stack
 
 **Languages:** Python, TypeScript, SQL<br>
 **Web:** FastAPI, React<br>
-**AI:** PyTorch, LLM applications, RAG<br>
+**AI:** PyTorch, LLMs, RAG<br>
 **Infrastructure:** Docker, Kubernetes, Jenkins, Grafana
