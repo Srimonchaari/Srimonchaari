@@ -4,6 +4,12 @@ One note per day — updated automatically via GitHub Actions.
 
 ---
 
+## 2026-12-30
+
+> *The embedding model matters as much as the generation model in a RAG system.*
+
+---
+
 ## 2026-12-28
 
 > *FAISS is fast but HNSW indexes scale better for approximate nearest neighbor at production volume.*
