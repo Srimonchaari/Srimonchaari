@@ -6,13 +6,15 @@ I have about 2.5 years of work experience in software and AI across Germany and 
 
 [Website](https://www.srimonchaari.eu) · [LinkedIn](https://www.linkedin.com/in/srimon/) · [Email](mailto:srimonchaari@gmail.com)
 
-## About me
+## 👋 About me
 
 I like taking things apart to see how they work. When a technology catches my interest, I want to understand the science behind it, and I learn that best by building it myself. Lately that's mostly AI.
 
-Outside of work, I'm a national-level diver and state-level swimmer.
+I'm a listener first, but I like to add my own ideas too. I'm always up for an open conversation about tech, because talking things through helps me think.
 
-## Experience
+I used to compete as a national-level diver and state-level swimmer. These days I swim for recovery.
+
+## 💼 Experience
 
 | Company | Role | Country | Period |
 | --- | --- | --- | --- |
@@ -21,9 +23,9 @@ Outside of work, I'm a national-level diver and state-level swimmer.
 | Robert Bosch | AI Engineering Intern | Germany | Apr 2025 to Oct 2025 |
 | Big Bang Boom Solutions | System Engineer | India | Nov 2023 to Sep 2024 |
 
-At Bosch I built an internal web app that engineers use to find the cause of wafer defects. It cut the processing time from 25 minutes to 7.
+At Bosch I built an internal web app that engineers use to find the cause of wafer defects. It cut the processing time from 25 minutes to 7. I spent my last month there handing over my work and talking with the people I'd worked with.
 
-## Education
+## 🎓 Education
 
 | University | Degree | Country | Period |
 | --- | --- | --- | --- |
@@ -32,7 +34,7 @@ At Bosch I built an internal web app that engineers use to find the cause of waf
 
 I moved from India to Germany in 2024 to start my master's.
 
-## Master's thesis
+## 🔬 Master's thesis
 
 **[Attribution-Guided Mixed-Precision Quantization for Dynamic Facial Expression Recognition](https://github.com/Srimonchaari/Attribution-Guided-Mixed-Precision-Quantization-for-Dynamic-Facial-Expression-Recognition)**
 
@@ -40,12 +42,12 @@ I test whether heatmaps can show which parts of a video emotion recognition mode
 
 The experiments are done and I'm writing it up now. Feedback is welcome, please [open an issue](https://github.com/Srimonchaari/Attribution-Guided-Mixed-Precision-Quantization-for-Dynamic-Facial-Expression-Recognition/issues/new).
 
-## Projects
+## 🛠️ Projects
 
 - [BHAAG AI](https://bhaag-ai.fly.dev/): a web app that writes job applications and checks every claim against your real experience
 - [SensorSpeak](https://github.com/Srimonchaari/SensorSpeak): ask questions about motion sensor data in plain English, fully offline
 
-## Tech stack
+## 💻 Tech stack
 
 **Languages:** Python, TypeScript, SQL<br>
 **Web:** FastAPI, React<br>
