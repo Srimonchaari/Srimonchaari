@@ -25,7 +25,7 @@ I used to compete in high board diving at national level and swimming at state l
 | [Robert Bosch](https://www.bosch.com/) | AI Engineering Intern | Germany | Apr 2025 to Oct 2025 |
 | [Big Bang Boom Solutions](https://www.bigbangboom.com/) | System Engineer | India | Nov 2023 to Sep 2024 |
 
-At Ansehn I help get our platform ready for 10 times more customers. Most of my time goes into speeding up the database and reviewing security. When I make a technical decision, I check that it will still work at that size.
+At Ansehn I work on getting our platform ready for 10 times more customers. I speed up the database, review security and fight the daily fires when bugs come in. I love this job. The company is growing, AI keeps changing, and I'm growing with both.
 
 At Bosch I built an internal web app that helps engineers find the cause of wafer defects. It cut the processing time from 25 minutes to 7. I started as an intern, and they trusted me enough to keep me on as a working student. I'm still in touch with the team.
 
